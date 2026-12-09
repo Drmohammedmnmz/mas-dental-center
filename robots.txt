@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://drmohammedmnmz.github.io/mas-dental-center/sitemap.xml
+Sitemap: https://www.masdentalcenter.net/sitemap.xml
